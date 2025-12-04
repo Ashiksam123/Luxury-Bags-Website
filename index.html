@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luxury Bags</title>
+  <link rel="stylesheet" href="style.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@1,18..144,900&display=swap" rel="stylesheet">
+</head>
+  <body>
+
+     <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-warning py-3">
+    <div class="container">
+      <a class="navbar-brand text-white" href="#"><h1 class="fst-italic lette">LUXE</h1></a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <form class="d-none d-md-flex ms-3 flex-grow-1">
+          <input class="form-control form-control-sm rounded border-dark p-2" type="search" placeholder="Search your bags">
+        </form>
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link text-dark fw-bold" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-bold" href="shop.html">Shop</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-bold" href="About.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-bold" href="product.html">Our Product</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-bold" href="contact.html">Contact Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class='bx bx-user-circle fs-3 text-dark'  data-bs-toggle="modal" data-bs-target="#exampleModal" ></i></a></li>
+          <!-- Button trigger modal -->
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="text-start ms-3 mt-3">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+    <div class="mb-2">
+      <div class="row justify-content-center">
+        <div class="col-10 col-sm-8 col-md-8 col-lg-8 col-xl-8">
+
+          <div class="text-center mb-4">
+            <h1 class="fw-bold">Sing in</h1>
+          </div>
+
+          <form class="bg-white">
+            <div class="mb-3">
+              <input type="text" class="form-control rounded-2 border-dark" id="fullname" placeholder="Full name">
+            </div>
+
+            <div class="mb-3">
+              <input type="email" class="form-control rounded-2 border-dark" id="email" placeholder="Email">
+            </div>
+
+            <div class="form-check mb-3 d-flex align-items-start">
+              <input class="form-check-input mt-1 border-dark" type="checkbox" value="" id="agree">
+              <label class="form-check-label ms-2" for="agree">
+                I understood the <a href="#">terms &amp; policy</a>.
+              </label>
+            </div>
+
+            <div class="d-grid mb-3">
+              <button type="button" class="btn btn-secondary btn-lg rounded">Create Account</button>
+            </div>
+
+            <div class="d-flex align-items-center mb-3">
+              <hr class="flex-grow-1 opacity-75">
+              <small class="mx-2 fw-semibold" style="color: rgb(6, 6, 133);">OR</small>
+              <hr class="flex-grow-1 opacity-75">
+            </div>
+
+            <div class="d-grid mb-3">
+              <button type="button" class="btn btn-outline-dark btn-lg rounded d-flex align-items-center justify-content-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 48 48" aria-hidden="true">
+                  <path fill="#EA4335" d="M24 9.5c3.9 0 7 1.6 9.1 2.9l6.7-6.6C36 3 30.7 1 24 1 14.8 1 6.9 6.5 3 14.9l7.8 6.1C12.6 16.1 17.8 9.5 24 9.5z"/>
+                  <path fill="#34A853" d="M46.5 24c0-1.6-.1-2.8-.4-4H24v8h12.7c-.6 3-2.9 6-6.7 7.8l7.2 5.6C44.6 36.5 46.5 30.6 46.5 24z"/>
+                  <path fill="#4A90E2" d="M10.8 29.1A14.9 14.9 0 0 1 9.5 24c0-1.6.3-3.1.8-4.5L3.5 13.4A24 24 0 0 0 0 24c0 3.7.9 7.2 2.5 10.3l8.3-5.2z"/>
+                  <path fill="#FBBC05" d="M24 46.5c6.5 0 12-2.1 16-5.8l-7.6-5.9c-2.2 1.5-5 2.4-8.4 2.4-6.3 0-11.7-4.2-13.6-9.9L3 33.6C6.9 41.6 14.8 46.5 24 46.5z"/>
+                </svg>
+                <span class="small">Sign in with Google</span>
+              </button>
+            </div>
+
+            <p class="text-center mt-3 mb-0 fw-bold">Already have an account ? <a href="#" class="text-danger text-decoration-none">Log in</a></p>
+
+          </form>
+
+        </div>
+      </div>
+    </div>
+      </div>
+    </div>
+  </div>
+</div>
+          <li class="nav-item"><a class="nav-link" href="#"  data-bs-toggle="offcanvas" data-bs-target="#rightCanvas"><i class='bx bxs-cart fs-3 text-dark'></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Right Side Modal -->
+<div class="offcanvas offcanvas-end h-75" tabindex="-1" id="rightCanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Your Shopping Cart</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">
+          <!-- BODY -->
+      <div class="modal-body">
+
+        <!-- ITEM TEMPLATE -->
+        <div class="cart-item d-flex align-items-center mb-3" data-price="960">
+          <img src="Images/46a96d41354774ff1caeffd0eb27bdde7dca46f7_original.jpeg" width="70">
+          <div class="ms-3 w-100">
+            <h6 class="mb-1">Blue Leather Bag</h6>
+            <div class="d-flex justify-content-between">
+              <div class="d-flex align-items-center">
+                <button class="btn btn-sm btn-outline-dark minus">−</button>
+                <span class="mx-2 qty">1</span>
+                <button class="btn btn-sm btn-outline-dark plus">+</button>
+              </div>
+              <strong class="item-total">₹960</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-item d-flex align-items-center mb-3" data-price="1120">
+          <img src="Images/2e8f2f1137511743052e9803bf7d0023 (1).jpg" width="70">
+          <div class="ms-3 w-100">
+            <h6 class="mb-1">Brown Leather Bag</h6>
+            <div class="d-flex justify-content-between">
+              <div class="d-flex align-items-center">
+                <button class="btn btn-sm btn-outline-dark minus">−</button>
+                <span class="mx-2 qty">1</span>
+                <button class="btn btn-sm btn-outline-dark plus">+</button>
+              </div>
+              <strong class="item-total">₹1,120</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-item d-flex align-items-center mb-3" data-price="960">
+          <img src="Images/2f4f1c6d7dba173a2aea9a07207f16a661af6496_original.jpeg" width="70">
+          <div class="ms-3 w-100">
+            <h6 class="mb-1">Black Leather Bag</h6>
+            <div class="d-flex justify-content-between">
+              <div class="d-flex align-items-center">
+                <button class="btn btn-sm btn-outline-dark minus">−</button>
+                <span class="mx-2 qty">1</span>
+                <button class="btn btn-sm btn-outline-dark plus">+</button>
+              </div>
+              <strong class="item-total">₹960</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-item d-flex align-items-center mb-3" data-price="1250">
+          <img src="Images/lovepik-fashion-womens-bag-with-white-background-picture_500766681.jpg" width="70">
+          <div class="ms-3 w-100">
+            <h6 class="mb-1">Pink Leather Bag</h6>
+            <div class="d-flex justify-content-between">
+              <div class="d-flex align-items-center">
+                <button class="btn btn-sm btn-outline-dark minus">−</button>
+                <span class="mx-2 qty">1</span>
+                <button class="btn btn-sm btn-outline-dark plus">+</button>
+              </div>
+              <strong class="item-total">₹1,250</strong>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- FOOTER -->
+      <div class="modal-footer d-block">
+        <div class="d-flex justify-content-between fs-5">
+          <span>Total</span>
+          <span id="grandTotal"></span>
+        </div>
+
+        <button class="btn btn-dark w-100 mt-3" data-bs-toggle="modal" data-bs-target="#exampleModals">Proceed to Checkout</button>
+      </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModals" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5 text-warning lette" id="exampleModalLabel">LUXE</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="bg-secondary p-2 text-white text-center fw-semibold">Extra Discount Available at Payment Shop</div>
+        <!-- Order summary header (collapsible lookalike) -->
+            <div class="d-flex align-items-center">
+              <div class="me-2 fs-5 mt-2"><i class='bx bxs-cart fs-3 text-dark'></i></div>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <div class="fw-semibold">Order Summary ▼</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gift card / discount code row -->
+            <form class="mt-2">
+              <div class="row g-2 align-items-center">
+                <div class="col-8 col-md-9">
+                  <input type="text" class="form-control border-secondary" placeholder="Gift Card / Discount code" aria-label="Discount code">
+                </div>
+                <div class="col-4 col-md-3">
+                  <button class="btn btn-outline-secondary w-100" type="button">Apply</button>
+                </div>
+              </div>
+            </form>
+      </div>
+      <div class="modal-footer">
+        <div class="container">
+       <h6 class="mb-3">Contact Details</h6>
+
+            <form>
+              <!-- First & Last name side-by-side on md+ -->
+              <div class="row g-2 mb-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label small">First Name</label>
+                  <input type="text" class="border-secondary form-control">
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label small">Last Name</label>
+                  <input type="text" class="border-secondary form-control">
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label small">Email</label>
+                <input type="email" class="border-secondary form-control">
+              </div>
+
+              <div class="mb-4">
+                <label class="form-label small">Phone Number</label>
+                <div class="input-group">
+                  <select class="form-select col-auto rounded border-dark-subtle" style="max-width: 110px;">
+                    <option value="+91">+91</option>
+                    <option value="+1">+1</option>
+                    <option value="+44">+44</option>
+                  </select>
+                  <input type="number" class="border-secondary ms-2 rounded form-control" aria-label="Phone number">
+                </div>
+              </div>
+
+              <div class="d-grid">
+              <button type="button" class="btn btn-secondary btn-lg rounded-3 w-100 d-flex justify-content-center align-items-center">
+                <span class="me-2" data-bs-toggle="modal" data-bs-target="#exampleModaless">Continue &nbsp;➜</span>
+              </button>
+            </div>
+            </form>
+            </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModaless" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5 text-warning lette" id="exampleModalLabel">LUXE</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+         <div class="bg-secondary p-2 text-white text-center fw-semibold">Extra Discount Available at Payment Shop</div>
+        <!-- Order summary header (collapsible lookalike) -->
+            <div class="d-flex align-items-center">
+              <div class="me-2 fs-5 mt-2"><i class='bx bxs-cart fs-3 text-dark'></i></div>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <div class="fw-semibold">Order Summary ▼</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gift card / discount code row -->
+            <form class="mt-2">
+              <div class="row g-2 align-items-center">
+                <div class="col-8 col-md-9">
+                  <input type="text" class="form-control border-secondary" placeholder="Gift Card / Discount code" aria-label="Discount code">
+                </div>
+                <div class="col-4 col-md-3">
+                  <button class="btn btn-outline-secondary w-100" type="button">Apply</button>
+                </div>
+              </div>
+            </form>
+      </div>
+      <div class="modal-footer">
+        <div class="bg-white container">
+          <h5 class="mb-4">Delivery Options</h5>
+
+          <form>
+            <!-- Option 1 -->
+            <div class="form-check d-flex justify-content-between align-items-start mb-3">
+              <div class="d-flex">
+                <input class="form-check-input mt-1 border-success" type="radio" name="delivery" id="opt1">
+                <label class="form-check-label ms-2" for="opt1">
+                  <div class="fw-semibold">Standard 5-7 Business Days</div>
+                </label>
+              </div>
+              <div class="ms-3 align-self-center">
+                <small class="text-success fw-bold">FREE</small>
+              </div>
+            </div>
+
+            <!-- Option 2 -->
+            <div class="form-check d-flex justify-content-between align-items-start mb-3">
+              <div class="d-flex">
+                <input class="form-check-input mt-1 border-success" type="radio" name="delivery" id="opt2">
+                <label class="form-check-label ms-2" for="opt2">
+                  <div class="fw-semibold">2 - 4 Business Days</div>
+                </label>
+              </div>
+              <div class="ms-3 align-self-center">
+                <small class="text-muted">+ ₹5</small>
+              </div>
+            </div>
+
+            <!-- Option 3 -->
+            <div class="form-check d-flex justify-content-between align-items-start mb-4">
+              <div class="d-flex">
+                <input class="form-check-input mt-1 border-success" type="radio" name="delivery" id="opt3">
+                <label class="form-check-label ms-2" for="opt3">
+                  <div class="fw-semibold">Same day delivery</div>
+                </label>
+              </div>
+              <div class="ms-3 align-self-center">
+                <small class="text-muted">+ ₹15</small>
+              </div>
+            </div>
+
+            <!-- Continue button -->
+            <div class="d-grid">
+              <button type="button" class="btn btn-secondary btn-lg rounded-3 w-100 d-flex justify-content-center align-items-center">
+                <span class="me-2" data-bs-toggle="modal" data-bs-target="#exampleModale">Continue &nbsp;➜</span>
+              </button>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModale" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5 text-warning lette" id="exampleModalLabel">LUXE</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="bg-secondary p-2 text-white text-center fw-semibold">Extra Discount Available at Payment Shop</div>
+        <!-- Order summary header (collapsible lookalike) -->
+            <div class="d-flex align-items-center">
+              <div class="me-2 fs-5 mt-2"><i class='bx bxs-cart fs-3 text-dark'></i></div>
+              <div class="flex-grow-1">
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <div class="fw-semibold">Order Summary ▼</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gift card / discount code row -->
+            <form class="mt-2">
+              <div class="row g-2 align-items-center">
+                <div class="col-8 col-md-9">
+                  <input type="text" class="form-control border-secondary" placeholder="Gift Card / Discount code" aria-label="Discount code">
+                </div>
+                <div class="col-4 col-md-3">
+                  <button class="btn btn-outline-secondary w-100" type="button">Apply</button>
+                </div>
+              </div>
+            </form>
+      </div>
+      <div class="modal-footer">
+       <div class="container">
+
+          <!-- Heading -->
+          <h5 class="mb-3">Payment Methods</h5>
+          <div class="form-check mb-3">
+            <input class="form-check-input border-success" type="radio" name="paymentMethod" id="cod">
+            <label class="form-check-label" for="cod">
+              <strong>Pay on Delivery</strong>
+              <div class="small text-muted">Pay with cash on delivery</div>
+            </label>
+          </div>
+
+          <!-- Credit / Debit option -->
+          <div class="form-check mb-3">
+            <input class="form-check-input border-success" type="radio" name="paymentMethod" id="card">
+            <label class="form-check-label d-flex align-items-center" for="card">
+              <div>
+                <strong>Credit/Debit Cards</strong>
+                <div class="small text-muted">Pay with your Credit / Debit Card</div>
+              </div>
+              <!-- card logos placeholder (keeps responsive) -->
+              <div class="ms-auto d-none d-sm-flex align-items-center">
+                <img src="Images/visa.jpg" alt="visa" class="ms-2" style="height:20px;">
+                <img src="Images/master.webp" alt="master" class="ms-2" style="height:20px;">
+                <img src="Images/gp.webp" alt="amex" class="ms-2" style="height:20px;">
+              </div>
+            </label>
+          </div>
+
+          <!-- Card input area (visible regardless of radio for demo) -->
+          <div class="mt-3">
+            <label for="cardNumber" class="form-label visually-hidden">Card Number</label>
+            <div class="input-group mb-3">
+              <input id="cardNumber" type="text" class="form-control border-secondary" placeholder="Card Number" aria-label="Card number">
+                         <span class="input-group-text border-secondary">💳</span>
+            </div>
+
+            <!-- decorative separator using Bootstrap border utility -->
+            <div class="border-top border-dark-subtle my-3"></div>
+            <div class="d-grid">
+              <button type="button" class="btn btn-secondary rounded-3 py-2">
+                Pay 3,499.00
+              </button>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- HERO -->
+    <header class="container-fluid py-3 bg-1">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h2 class="display-5 fw-bold fon">Clean And Elegant Handbags Cherishing Designs !</h2>
+            <p class="fw-semibold fs-5">Discover our curated collection of handcrafted luxury handbags, where Italian craftsmanship meets contemporary design.</p>
+            <p class="mb-4 text-center fw-bold fs-2">Sale Up to 20% Off</p>
+            <div class="text-center">
+            <a href="shop.html" class="btn btn-warning btn-lg text-white fw-bold">Shop now &rarr;</a>
+          </div>
+          </div>
+          <div class="col-lg-6 text-center">
+<div id="autoZoomCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="Images/f487f94f78c86e949e2d7d3878135322.jpg" 
+           class="d-block w-100"
+           style="transition: transform 3s ease; transform: scale(1.15); height:400px; object-fit:contain;">
+    </div>
+
+    <div class="carousel-item">
+      <img src="Images/9b5f118ea8e27ee5be400b23f9242a8b0ca63e24_original.jpeg" 
+           class="d-block w-100"
+           style="transition: transform 3s ease; transform: scale(1.15); height:400px; object-fit:contain;">
+    </div>
+
+    <div class="carousel-item" id="sh">
+      <img src="Images/istockphoto-1223379047-612x612.jpg" 
+           class="d-block w-100 rounded-2"
+           style="transition: transform 3s ease; transform: scale(1.15); height:400px; object-fit:contain;">
+    </div>
+
+  </div>
+</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- FEATURES -->
+    <section class="container py-5">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold">Strong Material</h5>
+          <p class="text-muted small">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        <div class="vr p-0 my-1 opacity-50 d-none d-md-block"></div>
+        <div class="col-md-4 mb-4">
+          <h5 class="fw-bold">Absolute Modern</h5>
+          <p class="text-muted small">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+        <div class="vr p-0 my-1 opacity-50 d-none d-md-block"></div>
+        <div class="col-md-3 mb-4 ms-md-2">
+          <h5 class="fw-bold">Wind Proof Material</h5>
+          <p class="text-muted small">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        </div>
+      </div>
+    </section>
+
+<!-- image secttion -->
+
+  <div class="container mb-5">
+    <div class="text-center mb-2">
+      <p>New Collections</p>
+    </div>
+
+    <!-- Main heading -->
+    <div class="text-center mb-4">
+      <h2 class="fw-bold text-uppercase mb-1" style="letter-spacing:1px"><u>Trending Products</u></h2>
+    </div>
+    <div class="row text-center gy-4">
+      <!-- item 1 -->
+      <div class="col-12 col-md-4">
+        <div class="mb-2">
+          <div class="text-uppercase text-muted small mb-2">New Arrival</div>
+          <div class="card border sha-1 overflow-hidden" id="sh">
+            <div class="p-4 bg-white d-flex justify-content-center align-items-center" style="min-height:220px;">
+              <img src="Images/lovepik-fashion-womens-bag-with-white-background-picture_500766681.jpg" class="img-fluid" alt="Bag 1" style="max-height:180px; object-fit:contain;">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- item 2 -->
+      <div class="col-12 col-md-4">
+        <div class="mb-2">
+          <div class="text-uppercase text-muted small mb-2">Trending Product</div>
+          <div class="card border sha-1 overflow-hidden" id="sh">
+            <div class="p-4 bg-white d-flex justify-content-center align-items-center" style="min-height:220px;">
+              <img src="Images/71-j7IlwMfL._AC_UL600_SR600,600_.jpg" class="img-fluid" alt="Bag 2" style="max-height:180px; object-fit:contain;">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- item 3 -->
+      <div class="col-12 col-md-4">
+        <div class="mb-2">
+          <div class="text-uppercase text-muted small mb-2">Best Selling</div>
+          <div class="card border sha-1 overflow-hidden" id="sh">
+            <div class="p-4 bg-white d-flex justify-content-center align-items-center" style="min-height:220px;">
+              <img src="Images/61eWKUNiwRL._UY300_.jpg" class="img-fluid" alt="Bag 3" style="max-height:180px; object-fit:contain;">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shop by Categories heading -->
+    <div class="text-center mt-5 mb-1">
+      <h3 class="fw-bold text-decoration-underline">Shop by Categories</h3>
+      <p class="text-muted mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit,</p>
+    </div>
+
+    <!-- 3 category images (cards) -->
+    <div class="row g-4 mt-3">
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm rounded-3 overflow-hidden mt-md-4">
+          <img src="Images/344aae005784c9481a512df39f82cab7.png" class="card-img-top img-fluid" alt="Category 1" style="height:320px; object-fit:cover;">
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm rounded-3 overflow-hidden">
+          <img src="Images/k-1.jpg" class="card-img-top img-fluid" alt="Category 2" style="height:400px; object-fit:cover;">
+        </div>
+      </div>
+
+      <div class="col-12 col-sm-6 col-md-4">
+        <div class="card border-0 shadow-sm rounded-3 overflow-hidden mt-md-4">
+          <img src="Images/istockphoto-1223379047-612x612.jpg" class="card-img-top img-fluid" alt="Category 3" style="height:320px; object-fit:cover;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container py-4">
+    <h2 class="text-center fw-bold mb-4"><u>Our Available Products</u></h2>
+
+    <!-- Scrollable Card Section -->
+    <div class="box py-4">
+        <div class="row g-3">
+
+            <!-- CARD 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card sha-1 p-2" id="sh">
+                    <span class="text-end"><i class="heart-icon bi bi-heart fs-5" style="cursor:pointer;"></i></span>
+                    <div class="text-center">
+                    <img src="Images/2e8f2f1137511743052e9803bf7d0023 (1).jpg" class="img-fluid rounded-5">
+                    </div>
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold">Gucci Duffle bag</h6>
+                        <p class="m-0 text-danger fw-semibold">₹960 <del class="text-secondary">₹1160</del></p>
+                        <p class="m-0">
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bx-star'></i>
+                            <i class='bx bx-star'></i> <small>(65)</small>
+                        </p>
+                        <button class="btn btn-warning btn-sm mt-2 w-50 rounded-5 text-white fw-semibold"  data-bs-toggle="offcanvas" data-bs-target="#rightCanvas">Add to cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card sha-1 p-2" id="sh">
+                    <span class="text-end"><i class="heart-icon bi bi-heart fs-5" style="cursor:pointer;"></i></span>
+                    <div class="text-center">
+                    <img src="Images/46a96d41354774ff1caeffd0eb27bdde7dca46f7_original.jpeg" class="img-fluid rounded-5">
+                    </div>
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold">Bulu Leather bag</h6>
+                        <p class="m-0 text-danger fw-semibold">₹1,120 <del class="text-secondary">₹1160</del></p>
+                        <p class="m-0">
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i> <small>(65)</small>
+                        </p>
+                        <button class="btn btn-warning btn-sm mt-2 w-50 rounded-5 text-white fw-semibold"  data-bs-toggle="offcanvas" data-bs-target="#rightCanvas">Add to cart</button>
+                    </div>
+                </div>
+            </div>
+           <div class="col-12 col-md-6 col-lg-4">
+                <div class="card sha-1 p-2" id="sh">
+                    <span class="text-end"><i class="heart-icon bi bi-heart fs-5" style="cursor:pointer;"></i></span>
+                    <div class="text-center">
+                    <img src="Images/2f4f1c6d7dba173a2aea9a07207f16a661af6496_original.jpeg" class="img-fluid rounded-5">
+                    </div>
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold">Black Leather bag</h6>
+                        <p class="m-0 text-danger fw-semibold">₹960 <del class="text-secondary">₹1160</del></p>
+                        <p class="m-0">
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bx-star'></i>
+                            <i class='bx bx-star'></i> <small>(65)</small>
+                        </p>
+                        <button class="btn btn-warning btn-sm mt-2 w-50 rounded-5 text-white fw-semibold"  data-bs-toggle="offcanvas" data-bs-target="#rightCanvas">Add to cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card sha-1 p-2" id="sh">
+                    <span class="text-end"><i class="heart-icon bi bi-heart fs-5" style="cursor:pointer;"></i></span>
+                    <div class="text-center">
+                    <img src="Images/9b5f118ea8e27ee5be400b23f9242a8b0ca63e24_original.jpeg" class="img-fluid rounded-5">
+                    </div>
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold">Gucci Duffle bag</h6>
+                        <p class="m-0 text-danger fw-semibold">₹2,020 <del class="text-secondary">₹1160</del></p>
+                        <p class="m-0">
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bx-star'></i>
+                            <i class='bx bx-star'></i> <small>(65)</small>
+                        </p>
+                        <button class="btn btn-warning btn-sm mt-2 w-50 rounded-5 text-white fw-semibold"  data-bs-toggle="offcanvas" data-bs-target="#rightCanvas">Add to cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card sha-1 p-2" id="sh">
+                    <span class="text-end"><i class="heart-icon bi bi-heart fs-5" style="cursor:pointer;"></i></span>
+                    <div class="text-center">
+                    <img src="Images/51LPJ7pasVL._SY350_.jpg" class="img-fluid rounded-5">
+                   </div>
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold">Pink Leather bag</h6>
+                        <p class="m-0 text-danger fw-semibold">₹960 <del class="text-secondary">₹1160</del></p>
+                        <p class="m-0">
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i> <small>(65)</small>
+                        </p>
+                        <button class="btn btn-warning btn-sm mt-2 w-50 rounded-5 text-white fw-semibold"  data-bs-toggle="offcanvas" data-bs-target="#rightCanvas">Add to cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card sha-1 p-2" id="sh">
+                    <span class="text-end"><i class="heart-icon bi bi-heart fs-5" style="cursor:pointer;"></i></span>
+                    <div class="text-center">
+                    <img src="Images/51sRDYiqUKL._SY300_QL30_.jpg" class="img-fluid rounded-5">
+                    </div>
+                    <div class="card-body text-center">
+                        <h6 class="fw-bold">Black Leather bag</h6>
+                        <p class="m-0 text-danger fw-semibold">₹960 <del class="text-secondary">₹1160</del></p>
+                        <p class="m-0">
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bxs-star' style="color: yellow;"></i>
+                            <i class='bx bx-star'></i>
+                            <i class='bx bx-star'></i> <small>(65)</small>
+                        </p>
+                        <button class="btn btn-warning btn-sm mt-2 w-50 rounded-5 text-white fw-semibold"  data-bs-toggle="offcanvas" data-bs-target="#rightCanvas">Add to cart</button>
+                    </div>
+                </div>
+            </div>
+          </div>
+         </div>
+         </div>
+  <div class="text-center">
+    <a href="product.html"><button class="btn btn-dark px-5 fw-semibold">View All</button></a>
+  </div>
+
+  <!-- bg banner -->
+    <div class="bg-2 p-5 mt-5 text-center text-white">
+      <h2 class="let"><U>BEST ONE OF BRANDS</U></h2>
+      <p class="fw-semibold fs-5">Lorem ipsum dolor sit amet, consectetur adipiscing <br>elit, sed do elusmod tempor incididunt ut labore et <br>dolore magna aliqua.</p>
+      <a href="shop.html"><button class="btn btn-warning px-4 text-white fw-semibold" style="border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;">Shop now &rarr;</button></a>
+    </div>
+
+
+    <!-- TESTIMONIALS -->
+    <section class="container py-5">
+      <h4 class="text-center mb-4"><u>Testimonials</u></h4>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card sha border-0 h-100">
+            <div class="card-body">
+                <img src="Images/p-1.jpg" class="rounded-circle me-3" alt="avatar" height="50" width="50" >
+                 <div class="d-flex align-items-center justify-content-between mb-2 mt-3">
+                  <h6 class="mb-0">Shruthi Meharaj</h6>
+                  <small class="text-warning">★★★★★</small>
+                </div>
+              <p class="small">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card sha border-0 h-100">
+            <div class="card-body">
+                <img src="Images/p-2.jpg" class="rounded-circle me-3" alt="avatar" width="50" height="50">
+                <div class="d-flex align-items-center justify-content-between mb-2 mt-3">
+                  <h6 class="mb-0">Leena Mathan</h6>
+                  <small class="text-warning">★★★★★</small>
+                </div>
+             <p class="small">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card sha border-0 h-100">
+            <div class="card-body">
+                <img src="Images/p-3.jpg" class="rounded-circle me-3" alt="avatar" width="50" height="50">
+                <div class="d-flex align-items-center justify-content-between mb-2 mt-3">
+                  <h6 class="mb-0">Nilam Agarwal</h6>
+                  <small class="text-warning">★★★★★</small>
+                </div>
+              <p class="small">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBSCRIBE SECTION -->
+<div class="container py-4">
+    <div class="d-flex flex-column flex-md-row align-items-center justify-content-center rounded-4" style="background-color: rgb(245, 243, 242);">
+
+        <div class="flex-shrink-0">
+            <img src="Images/51nrRLw3A3L._UY1000_.jpg" class="img-fluid rounded" style="max-width: 320px;">
+        </div>
+
+        <div class="d-flex flex-column justify-content-center text-center w-100 p-4">
+            <h3 class="fw-bold mb-3">
+                Get special offers, <br>
+                Subscribing to our Bags
+            </h3>
+            <div class="d-flex flex-column flex-sm-row align-items-center gap-2">
+                <input type="email" class="form-control rounded px-3 py-2 bg-white shadow-sm"
+                       placeholder="Enter your email">
+                <button class="btn btn-warning rounded px-4 py-2 fw-semibold">
+                    Subscribe
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ABOUT -->
+    <section class="container mb-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-5">
+            <div>
+          <img src="Images/9b5f118ea8e27ee5be400b23f9242a8b0ca63e24_original.jpeg" alt="model with bag" class="img-fluid rounded">
+        </div>
+        </div>
+        <div class="col-lg-7">
+          <h3 class="fw-bold text-center"><u>About Us</u></h3>
+          <p>She started with an out-of-home business but with her resilience to achieve more; Baggit became an industry leader. With a strong belief in Quality Bags for Quality People, she built this niche showcasing her designs of quirky non-leather handbags. Her zeal to inspire is reflected in her book Bag it all, where she has shared her journey from the Art of Falling to Doing Business with Love.
+            <span class="collapse" id="moreText"> She started with an out-of-home business but with her resilienceto achieve more; Baggit became an industry leader</span>
+          </p>
+          <div class="text-center">
+          <button class="btn btn-dark" data-bs-toggle="collapse" href="#moreText" id="toggleBtn">View More</button>
+        </div>
+        </div>
+      </div>
+    </section>
+
+<!-- FOOTER -->
+  <footer class="bg-dark text-light pt-4 pb-3">
+    <div class="container">
+
+      <div class="row">
+
+        <div class="col-md-6 mb-3 text-center text-md-start">
+          <h1 class="text-warning fst-italic lette">LUXE</h1>
+          <p class="small">Discover our curated collection of handcrafted luxury handbags, Where Italian craftsmanship meets contemporary design.</p>
+          <div class="d-flex gap-2 justify-content-center justify-content-md-start">
+            <i class='bx bxl-facebook p-1 bg-white text-dark fs-4 rounded'></i>
+            <i class='bx bxl-instagram p-1 bg-white text-dark fs-4 rounded'></i>
+           <i class='bx bxl-twitter p-1 bg-white text-dark fs-4 rounded'></i>
+            <i class='bx bxl-linkedin p-1 bg-white text-dark fs-4 rounded'></i>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-2 mb-3 text-center text-md-start">
+          <h6 class="text-uppercase small">Shop</h6>
+          <p class="small mb-1">About us</p>
+          <p class="small mb-1">Shop</p>
+          <p class="small mb-1">Our Product</p>
+        </div>
+
+        <div class="col-6 col-md-2 mb-3 text-center text-md-start">
+          <h6 class="text-uppercase small">Support</h6>
+          <p class="small mb-1">Knowledge</p>
+          <p class="small mb-1">Live chat</p>
+          <p class="small mb-1">Contact us</p>
+        </div>
+
+        <div class="col-md-2 text-center text-md-start">
+           <h6 class="text-uppercase small">Jobs</h6>
+          <p class="small mb-1">Our team</p>
+          <p class="small mb-1">Leadership</p>
+          <p class="small mb-1">Privacy Policy</p>
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+
+<script src="script.js"></script>
+
+<script>
+  const btn = document.getElementById("toggleBtn");
+  const more = document.getElementById("moreText");
+
+  more.addEventListener("shown.bs.collapse", () => {
+    btn.textContent = "View Less";
+  });
+
+  more.addEventListener("hidden.bs.collapse", () => {
+    btn.textContent = "View More";
+  });
+</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
